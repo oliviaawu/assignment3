@@ -1,0 +1,177 @@
+/* 
+BC Civitas
+
+Regular
+font-family: "bc-civitas", sans-serif;
+font-weight: 400;
+font-style: normal;
+
+Medium
+font-family: "bc-civitas", sans-serif;
+font-weight: 500;
+font-style: normal;
+
+Semibold
+font-family: "bc-civitas", sans-serif;
+font-weight: 600;
+font-style: normal;
+
+Bold
+font-family: "bc-civitas", sans-serif;
+font-weight: 700;
+font-style: normal;
+
+Lato
+
+Regular
+font-family: "lato", sans-serif;
+font-weight: 400;
+font-style: normal;
+*/
+
+body {
+    background-color: #e5eff9;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #bdd2f4;
+    padding: 1rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.logo a {
+    margin: 0;
+    font-family: "bc-civitas", sans-serif;
+    font-weight: 600;
+    font-size: 1.75rem;
+    text-decoration: none;
+    color: #000000;
+}
+
+.nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.nav a {
+    text-decoration: none;
+    color: #000000;
+    font-family: "bc-civitas", sans-serif;
+    font-weight: 500;
+    margin-left: 1.5rem;
+    font-size: 1.5rem;
+}
+
+.nav a:hover {
+    color: #5d7791;
+}
+
+.menu {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.menu i {
+    font-size: 2rem;
+    color: #000000;
+}
+
+.welcome {
+    padding-top: 2rem;
+}
+
+h1 {
+    font-family: "bc-civitas", sans-serif;
+    font-weight: 600;
+    font-size: 2.2rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.welcome p {
+    font-family: "lato", sans-serif;
+    font-weight: 400;
+    font-size: 1.3rem;
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.section-title {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+}
+
+.more {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+}
+
+.more a {
+    text-decoration: none;
+    color: #000000;
+    font-family: "lato", sans-serif;
+    font-weight: 400;
+    font-size: 1.2rem;
+}
+
+.more a:hover {
+    color: #5d7791;
+}
+
+h2 {
+    font-family: "bc-civitas", sans-serif;
+    font-weight: 500;
+    font-size: 1.5rem;
+    margin: 0;
+}
+
+.images {
+    padding: 2rem 2rem 3rem 2rem;
+}
+
+.img {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 2rem;
+}
+
+img {
+    max-width: 100%;
+}
+
+.copyright {
+    text-align: center;
+    font-family: "lato", sans-serif;
+    font-weight: 400;
+    font-size: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.social-media {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    background-color: #bdd2f4;
+    padding: 1.5rem;
+}
+
+.social-media i {
+    font-size: 2rem;
+    color: #000000;
+}
+
+.social-media i:hover {
+    color: #5d7791;
+}
